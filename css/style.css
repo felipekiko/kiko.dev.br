@@ -352,7 +352,7 @@ header {
   justify-content: center;
   align-items: center;
   line-height: 1;
-  padding: 0.2rem;
+  padding: 0.2rem 0;
 }
 
 .cv-link:hover {
@@ -366,10 +366,11 @@ header {
 }
 
 .cv-lang {
-  font-size: 0.7rem;
+  font-size: 0.62rem;
   display: block;
   margin-top: 2px;
   font-weight: normal;
+  white-space: nowrap;
 }
 
 /* ===== Hero Section ===== */
